@@ -12,3 +12,8 @@
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero .lead,.hero-facts{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-emblem{min-height:370px}.team-grid{grid-template-columns:repeat(3,1fr)}.community{gap:35px}.about-grid{gap:35px}}
 @media(max-width:650px){.nav{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#0a1726;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.nav-links.open{display:flex}.hero-grid{padding:65px 0}.hero h1{letter-spacing:-1.5px}.hero-facts{justify-content:center;gap:22px;margin-top:35px}.hero-emblem{min-height:330px}.ring{width:320px;height:320px}.ring-two{width:360px;height:260px}.section{padding-top:72px;padding-bottom:75px}.section-head{display:block;margin-bottom:28px}.section-head>p{margin-top:8px}.about-grid{grid-template-columns:1fr}.about-mark{max-width:210px}.values{grid-template-columns:1fr}.team-grid{grid-template-columns:repeat(2,1fr)}.community{grid-template-columns:1fr;gap:30px}.footer-inner{padding:22px 0;align-items:flex-start;flex-direction:column}.footer-inner>p{text-align:left}}
 @media(max-width:390px){.team-grid{grid-template-columns:1fr}.member{min-height:165px}.hero-facts{gap:14px}}
+
+/* Floating hero emblem: logo gently rises and falls on its own */
+@keyframes emblem-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.emblem{animation:emblem-float 3.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.emblem{animation:none}}
